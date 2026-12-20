@@ -1,0 +1,64 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tejas G — AI &amp; ML Student and Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="60%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 110) rotate(140) scale(360 220)">
+      <stop stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 220) rotate(-10) scale(340 160)">
+      <stop stop-color="#818CF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="240" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="240" fill="url(#bg)"/>
+    <rect width="1200" height="240" fill="url(#grid)"/>
+    <rect width="1200" height="240" fill="url(#glow1)"/>
+    <rect width="1200" height="240" fill="url(#glow2)"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentBar)"/>
+
+    <!-- Minimal geometric wave & node graphic on right -->
+    <g opacity="0.9">
+      <path d="M770 175 C840 110, 895 195, 965 120 C1030 50, 1095 155, 1185 88" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="2" fill="none"/>
+      <path d="M790 202 C865 142, 920 218, 992 146 C1058 80, 1118 174, 1195 118" stroke="#2DD4BF" stroke-opacity="0.24" stroke-width="1.5" fill="none"/>
+      <path d="M845 78 L925 60 L980 110 L1075 84 L1132 136" stroke="#818CF8" stroke-opacity="0.26" stroke-width="1.2" fill="none"/>
+      <path d="M925 60 L965 120 L1075 84" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+      <circle cx="845" cy="78" r="3.5" fill="#38BDF8" fill-opacity="0.65"/>
+      <circle cx="925" cy="60" r="4.5" fill="#818CF8" fill-opacity="0.75"/>
+      <circle cx="965" cy="120" r="5" fill="#2DD4BF" fill-opacity="0.75"/>
+      <circle cx="980" cy="110" r="3" fill="#38BDF8" fill-opacity="0.6"/>
+      <circle cx="1075" cy="84" r="4.5" fill="#38BDF8" fill-opacity="0.75"/>
+      <circle cx="1132" cy="136" r="3.5" fill="#2DD4BF" fill-opacity="0.65"/>
+    </g>
+
+    <!-- Eyebrow -->
+    <rect x="52" y="42" width="368" height="26" rx="13" fill="#0F1F38" stroke="#1E3A5F" stroke-width="1"/>
+    <circle cx="68" cy="55" r="4.5" fill="#2DD4BF"/>
+    <text x="82" y="59.5" fill="#99F6E4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">B.E. CSE (AI &amp; ML) &#183; MIT THANDAVAPURA</text>
+
+    <!-- Name & handle -->
+    <text x="52" y="128" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.8">Tejas G</text>
+    <text x="292" y="124" fill="#64748B" font-family="'Consolas', 'Courier New', monospace" font-size="21" font-weight="500">@Tejas7575</text>
+
+    <!-- Clean tagline -->
+    <text x="52" y="164" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">AI &amp; Machine Learning &#183; Full-Stack Apps &#183; Interactive 3D Simulations</text>
+    <text x="52" y="192" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14">Building practical software, exploring deep learning, and learning by shipping projects.</text>
+  </g>
+  <rect x="0.6" y="0.6" width="1198.8" height="238.8" rx="15.4" stroke="#1E293B" stroke-width="1.2" fill="none"/>
+</svg>
