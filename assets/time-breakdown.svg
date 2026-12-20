@@ -1,0 +1,94 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tracked Antigravity Development Time by Project (Nov-Dec 2026)">
+  <defs>
+    <linearGradient id="chartBg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="340" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="340" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.6" y="0.6" width="1198.8" height="358.8" rx="15.4" fill="url(#chartBg)" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="40" y="42" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Tracked Build Time by Project (Nov 5 &#8211; Dec 20, 2026)</text>
+  <text x="40" y="64" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5">Measured from local Antigravity session logs using a 30-min idle-gap cap (deduplicated per project). Total: 20.00 hrs across 31 sessions.</text>
+
+  <text x="1160" y="46" fill="#38BDF8" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end">20.00 hrs total</text>
+  <line x1="40" y1="80" x2="1160" y2="80" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Gridlines (scale: 0 to 18h mapped from x=340 to x=970 => 35 px/hr) -->
+  <g stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4">
+    <line x1="340" y1="92" x2="340" y2="310"/>
+    <line x1="480" y1="92" x2="480" y2="310"/>
+    <line x1="620" y1="92" x2="620" y2="310"/>
+    <line x1="760" y1="92" x2="760" y2="310"/>
+    <line x1="900" y1="92" x2="900" y2="310"/>
+    <line x1="970" y1="92" x2="970" y2="310"/>
+  </g>
+  <g fill="#64748B" font-family="'Consolas', 'Courier New', monospace" font-size="11" text-anchor="middle">
+    <text x="340" y="328">0h</text>
+    <text x="480" y="328">4h</text>
+    <text x="620" y="328">8h</text>
+    <text x="760" y="328">12h</text>
+    <text x="900" y="328">16h</text>
+    <text x="970" y="328">18h</text>
+  </g>
+
+  <!-- Row 1: Sound-Classification (16.46 hrs -> 576.1 px) -->
+  <text x="40" y="114" fill="#F1F5F9" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600">Environmental Sound Intelligence</text>
+  <text x="40" y="129" fill="#64748B" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11">14 active days &#183; 22 sessions &#183; 67 prompts</text>
+  <rect x="340" y="101" width="630" height="24" rx="5" fill="#172033"/>
+  <rect x="340" y="101" width="576" height="24" rx="5" fill="url(#bar1)"/>
+  <text x="984" y="117.5" fill="#F8FAFC" font-family="'Consolas', monospace" font-size="12.5" font-weight="700">16.46h</text>
+  <text x="1044" y="117.5" fill="#94A3B8" font-family="'Consolas', monospace" font-size="12">(82.3%)</text>
+
+  <!-- Row 2: Predictive Maintenance (1.56 hrs -> 54.6 px) -->
+  <text x="40" y="151" fill="#E2E8F0" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600">Explainable Predictive Maintenance</text>
+  <text x="40" y="166" fill="#64748B" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11">2 active days &#183; 3 sessions &#183; 13 prompts</text>
+  <rect x="340" y="138" width="630" height="24" rx="5" fill="#172033"/>
+  <rect x="340" y="138" width="55" height="24" rx="5" fill="url(#bar2)"/>
+  <text x="984" y="154.5" fill="#E2E8F0" font-family="'Consolas', monospace" font-size="12.5" font-weight="700">1.56h</text>
+  <text x="1044" y="154.5" fill="#94A3B8" font-family="'Consolas', monospace" font-size="12">(7.8%)</text>
+
+  <!-- Row 3: SimPy NetSim 3D (0.69 hrs -> 24.1 px) -->
+  <text x="40" y="188" fill="#E2E8F0" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600">SimPy NetSim 3D (CN2)</text>
+  <text x="40" y="203" fill="#64748B" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11">1 active day &#183; 1 session &#183; 6 prompts</text>
+  <rect x="340" y="175" width="630" height="24" rx="5" fill="#172033"/>
+  <rect x="340" y="175" width="24" height="24" rx="5" fill="#A78BFA"/>
+  <text x="984" y="191.5" fill="#E2E8F0" font-family="'Consolas', monospace" font-size="12.5" font-weight="700">0.69h</text>
+  <text x="1044" y="191.5" fill="#94A3B8" font-family="'Consolas', monospace" font-size="12">(3.5%)</text>
+
+  <!-- Row 4: 3D Universe Explainer (0.63 hrs -> 22.1 px) -->
+  <text x="40" y="225" fill="#E2E8F0" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600">3D Universe Explainer</text>
+  <text x="40" y="240" fill="#64748B" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11">2 active days &#183; 3 sessions &#183; 11.6m strict*</text>
+  <rect x="340" y="212" width="630" height="24" rx="5" fill="#172033"/>
+  <rect x="340" y="212" width="22" height="24" rx="5" fill="#F472B6"/>
+  <text x="984" y="228.5" fill="#E2E8F0" font-family="'Consolas', monospace" font-size="12.5" font-weight="700">0.63h</text>
+  <text x="1044" y="228.5" fill="#94A3B8" font-family="'Consolas', monospace" font-size="12">(3.2%)</text>
+
+  <!-- Row 5: Scapy 3D Network Lab (0.45 hrs -> 15.8 px) -->
+  <text x="40" y="262" fill="#E2E8F0" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600">Scapy 3D Network Lab (ARP &amp; TCP)</text>
+  <text x="40" y="277" fill="#64748B" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11">1 active day &#183; 1 session &#183; 5 prompts</text>
+  <rect x="340" y="249" width="630" height="24" rx="5" fill="#172033"/>
+  <rect x="340" y="249" width="16" height="24" rx="5" fill="#FBBF24"/>
+  <text x="984" y="265.5" fill="#E2E8F0" font-family="'Consolas', monospace" font-size="12.5" font-weight="700">0.45h</text>
+  <text x="1044" y="265.5" fill="#94A3B8" font-family="'Consolas', monospace" font-size="12">(2.3%)</text>
+
+  <!-- Row 6: UNIX C Lab Suite (0.21 hrs -> 7.4 px) -->
+  <text x="40" y="299" fill="#E2E8F0" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" font-weight="600">UNIX System Programming Lab (C)</text>
+  <text x="40" y="314" fill="#64748B" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11">1 active day &#183; 1 session &#183; 6 POSIX programs</text>
+  <rect x="340" y="286" width="630" height="24" rx="5" fill="#172033"/>
+  <rect x="340" y="286" width="8" height="24" rx="4" fill="#94A3B8"/>
+  <text x="984" y="302.5" fill="#E2E8F0" font-family="'Consolas', monospace" font-size="12.5" font-weight="700">0.21h</text>
+  <text x="1044" y="302.5" fill="#94A3B8" font-family="'Consolas', monospace" font-size="12">(1.1%)</text>
+
+  <!-- Footnote -->
+  <text x="40" y="346" fill="#64748B" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5">*Earlier repos (ResumeAI, ML-Projects, AI-Powered Resume Screener) were built prior to tracked sessions. Strict 15-min idle-cap total: 15.23 hrs.</text>
+</svg>
