@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Tejas G" width="100%" />
+<img src="assets/header-ai.svg" alt="Tejas G — AI & Machine Learning" width="100%" />
 
 <br />
 
