@@ -48,7 +48,6 @@ I enjoy turning ideas into working software—from machine learning models and f
 - **Explainable Predictive Maintenance** — A machine learning dashboard that detects rare equipment failures and explains predictions using SHAP.
 - **Scapy 3D Network Lab** — An interactive 3D simulation showing ARP address resolution and the TCP three-way handshake packet by packet.
 - **3D Universe Explainer** — A browser-based 3D animated journey through the universe with synthesized voice narration.
-- **UNIX System Programming Lab** — Six C programs covering core POSIX system calls including environment variables, processes, pipes, signals, and daemons.
 
 ---
 
